@@ -1,0 +1,12 @@
+[
+  {
+    "id": "your-model-id",
+    "name": "你的模型显示名",
+    "url": "https://api.example.com/v1",
+    "apiKey": "在此填入你的密钥",
+    "maxInputTokens": 131072,
+    "maxOutputTokens": 32768,
+    "supportsToolCall": true,
+    "supportsImages": false
+  }
+]

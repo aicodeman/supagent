@@ -1,0 +1,19 @@
+# 构建产物与体积巨大的第三方运行时，不进仓库
+deb/
+app/lib/
+.pipcache/
+.tmp/
+
+# 本机运行数据（含密钥与个人数据）
+.supagent/
+
+# 测试工作区产物
+test_ws*/
+_e2e_supagent/
+
+# Python
+__pycache__/
+*.pyc
+
+# 桌面会话临时
+*.old.*
